@@ -1,0 +1,66 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-image: url(https://images.unsplash.com/photo-1649259441622-6d78703f4ea2?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dW5pdmVyc2l0eSUyMG9mJTIwYWxhYmFtYXxlbnwwfHwwfHx8MA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+h1 {
+    cursor: pointer;
+    margin-top: 40px;
+    font-size: 48px;
+    font-family: serif;
+    display: inline-block;
+}
+
+h2 {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+#query {
+    display: block;
+    margin: 20px auto;
+}
+
+#searchButton {
+    background-color: deepskyblue;
+    color: black;
+}
+
+#luckyButton {
+    background-color: lightgreen;
+    color: black;
+}
+
+#searchResults {
+    visibility: hidden;
+    margin-top: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#time {
+    visibility: hidden;
+}
